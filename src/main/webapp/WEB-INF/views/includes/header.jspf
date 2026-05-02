@@ -1,0 +1,14 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<header class="header">
+    <div class="header-inner">
+        <div class="brand">School Portal</div>
+        <nav class="nav" aria-label="Main">
+            <a href="${pageContext.request.contextPath}/">Home</a>
+            <a href="${pageContext.request.contextPath}/students">Students</a>
+            <a href="${pageContext.request.contextPath}/students/new">New student</a>
+            <a href="${pageContext.request.contextPath}/courses">Courses</a>
+            <a href="${pageContext.request.contextPath}/courses/new">New course</a>
+            <a href="${pageContext.request.contextPath}/enrollments">Enrollments (join)</a>
+        </nav>
+    </div>
+</header>
